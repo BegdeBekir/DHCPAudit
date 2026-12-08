@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dhcpaudit"
+version = "1.0.0"
+description = "Find every DHCP server that answers on a segment — and flag the one that should not be there — together with what each hands out: gateway, DNS, domain, WPAD URL (option 252), WINS and NetBIOS node type, PXE boot server and file. One DISCOVER with a random MAC and no REQUEST, so no lease is ever taken."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "dhcp", "rogue-dhcp", "wpad", "pxe", "netbios", "dhcp-snooping"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/DHCPAudit"
+Issues = "https://github.com/BegdeBekir/DHCPAudit/issues"
+
+[project.scripts]
+dhcpaudit = "dhcpaudit.cli:main"
+
+[tool.setuptools]
+packages = ["dhcpaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
