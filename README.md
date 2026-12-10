@@ -4,6 +4,10 @@
 
 **Find every DHCP server that answers on a segment — and flag the one that should not be there — together with what each hands out: gateway, DNS, domain, WPAD URL (option 252), WINS and NetBIOS node type, PXE boot server and file. One DISCOVER with a random MAC and no REQUEST, so no lease is ever taken.**
 
+![DHCPAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Whoever answers DHCP first sets the gateway, DNS servers and WPAD URL of every machine that boots on the segment.
 DHCPAudit shows who answers and what they say:
 

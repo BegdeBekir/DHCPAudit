@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1225" height="258" viewBox="0 0 1225 258" role="img" aria-label="dhcpaudit — network lab (Samba AD + services)">
+<rect width="1225" height="258" rx="10" fill="#0d1117"/>
+<rect width="1225" height="30" rx="10" fill="#161b22"/><rect y="20" width="1225" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="612" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">dhcpaudit — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">dhcpaudit --from scan.json</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">KIND    SERVER / MAC  OFFER        ROUTER     DNS         DOMAIN / NAME  WPAD                            EXTRA</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">------  ------------  -----------  ---------  ----------  -------------  ------------------------------  --------------------------------------------…</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">server  10.77.0.21    10.77.0.200  10.77.0.1  10.77.0.10  lab.local      http://wpad.lab.local/wpad.dat  WINS 10.77.0.10; node H-node; PXE 10.77.0.21…</tspan></text>
+<text x="20" y="161"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET         FINDING</tspan></text>
+<text x="20" y="179"><tspan fill="#484f58">--------  -------------  ---------------------------------------------------------</tspan></text>
+<text x="20" y="197"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.21:67  DHCP hands out a WPAD URL: http://wpad.lab.local/wpad.dat</tspan></text>
+<text x="20" y="215"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       10.77.0.21:67  DHCP leaves NetBIOS broadcast resolution on (H-node)</tspan></text>
+<text x="20" y="233"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      10.77.0.21:67  PXE boot offered (boot\x64\wdsnbp.com)</tspan></text>
+</g>
+</svg>
